@@ -1,0 +1,530 @@
+{
+  "current_draw": {
+    "numero_sorteo": "2458",
+    "fecha": "13/12/2026",
+    "numeros_telekino": [
+      1,
+      2,
+      6,
+      9,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24
+    ],
+    "numeros_rekino": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      20,
+      22,
+      23,
+      24
+    ],
+    "premios": {
+      "telekino": [
+        {
+          "categoria": "14 ACIERTOS",
+          "ganadores": "17",
+          "premio": "$ 365.999"
+        },
+        {
+          "categoria": "05",
+          "ganadores": "01",
+          "premio": "2027"
+        },
+        {
+          "categoria": "20",
+          "ganadores": "12",
+          "premio": "2026"
+        }
+      ],
+      "rekino": []
+    },
+    "tipo": "actual"
+  },
+  "available_draws": [
+    {
+      "valor": "2458",
+      "numero": "2458",
+      "fecha": "13-12-26",
+      "color": "VERDE",
+      "texto_completo": "2458 /13-12-26/ VERDE"
+    },
+    {
+      "valor": "2457",
+      "numero": "2457",
+      "fecha": "06-12-26",
+      "color": "VIOLETA",
+      "texto_completo": "2457 /06-12-26/ VIOLETA"
+    },
+    {
+      "valor": "2456",
+      "numero": "2456",
+      "fecha": "29-11-26",
+      "color": "ROJO",
+      "texto_completo": "2456 /29-11-26/ ROJO"
+    },
+    {
+      "valor": "2455",
+      "numero": "2455",
+      "fecha": "22-11-26",
+      "color": "CELESTE",
+      "texto_completo": "2455 /22-11-26/ CELESTE"
+    },
+    {
+      "valor": "2454",
+      "numero": "2454",
+      "fecha": "15-11-26",
+      "color": "ROSA",
+      "texto_completo": "2454 /15-11-26/ ROSA"
+    },
+    {
+      "valor": "2453",
+      "numero": "2453",
+      "fecha": "08-11-26",
+      "color": "AZUL",
+      "texto_completo": "2453 /08-11-26/ AZUL"
+    },
+    {
+      "valor": "2452",
+      "numero": "2452",
+      "fecha": "01-11-26",
+      "color": "VERDE",
+      "texto_completo": "2452 /01-11-26/ VERDE"
+    }
+  ],
+  "historical_draws": {
+    "2458": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2457": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2456": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2455": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2454": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2453": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    },
+    "2452": {
+      "numero_sorteo": "2458",
+      "fecha": "13/12/2026",
+      "numeros_telekino": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "numeros_rekino": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ],
+      "premios": {
+        "telekino": [
+          {
+            "categoria": "14 ACIERTOS",
+            "ganadores": "17",
+            "premio": "$ 365.999"
+          },
+          {
+            "categoria": "05",
+            "ganadores": "01",
+            "premio": "2027"
+          },
+          {
+            "categoria": "20",
+            "ganadores": "12",
+            "premio": "2026"
+          }
+        ],
+        "rekino": []
+      },
+      "tipo": "historico"
+    }
+  },
+  "scraped_at": "2026-12-15T13:49:28.964925",
+  "source_url": "https://www.telekino.com.ar/Resultados",
+  "total_draws_scraped": 8
+}
